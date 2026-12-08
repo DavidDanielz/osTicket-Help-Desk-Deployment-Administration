@@ -790,7 +790,7 @@ As John, I could no longer access the ticket after the transfer.
 
 ![Ticket 1 Access Denied](Images/20b-ticket-routed-sysadmins-john-no-longer-has-access.png)
 <br>
-*Confirmed John lost access to the ticket after the transfer.*
+*John was denied access after the transfer because he does not have access to the SysAdmins department.*
 
 ---
 
