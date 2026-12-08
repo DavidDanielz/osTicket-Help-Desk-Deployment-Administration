@@ -26,7 +26,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 | What this project proves | Where to look |
 | :--- | :--- |
-| I can deploy a full web stack (IIS, PHP, MySQL) on a Windows Server in Azure. | Step 1 through Step 16 |
+| I can deploy a full web stack (IIS, PHP, MySQL) on a Windows 11 virtual machine in Azure. | Step 1 through Step 16 |
 | I can configure a help desk system for a real support team (roles, departments, SLAs, help topics). | Step 17 |
 | I can manage the full lifecycle of a support ticket from creation to resolution, including escalation and permission changes. | Step 18 |
 | I can document technical work clearly with step-by-step instructions and visual evidence. | Every step |
@@ -430,7 +430,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ### Step 14: Create Database with HeidiSQL
 
-**Goal:** Create the `osticket` database and a dedicated database user via HeidiSQL, so the installer can connect to MySQL.
+**Goal:** Create the `osticket` database via HeidiSQL, so the installer can connect to MySQL.
 
 **Procedure:**
 
@@ -504,7 +504,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ![Useful links post-installation](images/step-13-config-file/step-13-useful-links.png.png)
 
-**Result:** osTicket is installed successfully and the admin account and database are configured. *Note: You must now remove write access from `ost-config.php` as instructed on the success page.*
+**Result:** osTicket is installed successfully and the admin account and database are configured. *Afterward, I removed write access from `ost-config.php` to secure it.*
 
 ---
 
@@ -954,7 +954,7 @@ John closed the ticket.
 ## Troubleshooting
 
 - **PHP extensions not loading in the installer** — ensure the `extension=` lines in `C:\PHP\php.ini` are uncommented, then run `iisreset`. PHP Manager's "Enable or disable an extension" does the same thing.
-- **"Database connection failed" in the installer** — verify the `osticket` user was created with `GRANT ALL PRIVILEGES ON osticket.*` and that the password in the installer matches what you set in HeidiSQL.
+- **"Database connection failed" in the installer** — check that the `osTicket` database exists and the MySQL root password is correct.
 - **HTTP 500 error when opening osTicket** — usually a missing extension or an incorrect `php-cgi.exe` registration; re-check Step 9 and Step 12.
 
 ---
@@ -964,7 +964,7 @@ John closed the ticket.
 - Microsoft Azure VM provisioning and networking
 - Windows 11 / IIS administration
 - PHP installation and configuration with PHP Manager
-- MySQL Server installation and database/user creation via HeidiSQL
+- MySQL Server installation and database creation via HeidiSQL
 - Web application deployment (osTicket) and troubleshooting
 - Technical documentation with step-by-step reproduction instructions
 
