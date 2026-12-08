@@ -706,11 +706,11 @@ I posted an internal note as John.
 
 ---
 
-I granted John full access to the SysAdmins department.
+As the admin, I gave John the All Access role so he could update the ticket.
 
 ![Admin Grants Access](Images/14-admin-grants-john-all_access.png)
 <br>
-*Granted John full access to the SysAdmins department.*
+*Gave John the All Access role. He was not given access to the SysAdmins department.*
 
 ---
 
