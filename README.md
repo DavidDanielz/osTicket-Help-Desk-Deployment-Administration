@@ -838,7 +838,7 @@ Jane changed the status to Resolved.
 
 ---
 
-![Ticket 1 Status Resolved](Images/25b-ticket-status-resolved-closed .png)
+![Ticket 1 Status Resolved](Images/25b-ticket-status-resolved-closed.png)
 <br>
 *Confirmed the ticket status was changed to Resolved.*
 
