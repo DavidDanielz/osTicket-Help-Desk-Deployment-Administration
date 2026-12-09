@@ -49,7 +49,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 1: Provision the Azure Virtual Machine
+## 🔵 Step 1: Provision the Azure Virtual Machine
 
 **Goal:** Create a Windows 11 VM in Microsoft Azure to host the osTicket environment.
 
@@ -91,7 +91,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 2: Connect via Remote Desktop
+## 🔵 Step 2: Connect via Remote Desktop
 
 **Goal:** Establish an RDP session to the Azure VM so configuration can begin.
 
@@ -117,7 +117,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 3: Download osTicket Installation Files
+## 🔵 Step 3: Download osTicket Installation Files
 
 **Goal:** Obtain the osTicket package and extract it inside the VM.
 
@@ -142,7 +142,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 4: Install IIS with CGI Enabled
+## 🔵 Step 4: Install IIS with CGI Enabled
 
 **Goal:** Install Internet Information Services (IIS) with the CGI feature enabled so IIS can execute PHP.
 
@@ -175,7 +175,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 5: Install IIS Dependencies
+## 🔵 Step 5: Install IIS Dependencies
 
 **Goal:** Install PHP Manager for IIS and the IIS URL Rewrite Module — both required for osTicket to run correctly.
 
@@ -196,7 +196,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 6: Install PHP Runtime
+## 🔵 Step 6: Install PHP Runtime
 
 **Goal:** Install PHP 7.3.8 to `C:\PHP` so IIS can execute PHP scripts.
 
@@ -226,7 +226,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 7: Install Microsoft Visual C++ Redistributable
+## 🔵 Step 7: Install Microsoft Visual C++ Redistributable
 
 **Goal:** Install the Visual C++ Redistributable required by PHP and MySQL.
 
@@ -246,7 +246,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 8: Install MySQL Server
+## 🔵 Step 8: Install MySQL Server
 
 **Goal:** Install MySQL Server to serve as the backend database for osTicket.
 
@@ -269,7 +269,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 9: Register PHP in IIS
+## 🔵 Step 9: Register PHP in IIS
 
 **Goal:** Register PHP with IIS via PHP Manager so IIS can execute `.php` files.
 
@@ -305,7 +305,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 10: Deploy osTicket Application Files
+## 🔵 Step 10: Deploy osTicket Application Files
 
 **Goal:** Copy the osTicket `upload` folder into IIS's web root and rename it to `osTicket`.
 
@@ -331,7 +331,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 11: Launch osTicket Web Installer
+## 🔵 Step 11: Launch osTicket Web Installer
 
 **Goal:** Open the osTicket setup page in a web browser to review the prerequisite checks.
 
@@ -348,7 +348,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 12: Configure PHP Extensions
+## 🔵 Step 12: Configure PHP Extensions
 
 **Goal:** Enable the PHP extensions required by osTicket so all installer prerequisites pass.
 
@@ -381,7 +381,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 13: Configure osTicket Configuration File
+## 🔵 Step 13: Configure osTicket Configuration File
 
 **Goal:** Create osTicket's configuration file and give IIS temporary write access so the installer can populate it.
 
@@ -428,7 +428,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 14: Create Database with HeidiSQL
+## 🔵 Step 14: Create Database with HeidiSQL
 
 **Goal:** Create the `osticket` database via HeidiSQL, so the installer can connect to MySQL.
 
@@ -476,7 +476,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 15: Complete Browser-Based Installation
+## 🔵 Step 15: Complete Browser-Based Installation
 
 **Goal:** Finish the osTicket installer by supplying help desk settings and database credentials.
 
@@ -533,7 +533,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 17: Post-Installation Configuration
+## 🔵 Step 17: Post-Installation Configuration
 
 **Goal:** Configure the departments, agents, roles, and SLAs to simulate a real support team.
 
@@ -662,7 +662,7 @@ If you are short on time, here is what this project proves and where to find it.
 
 ---
 
-### Step 18: Ticket Lifecycle Demonstration
+## 🔵 Step 18: Ticket Lifecycle Demonstration
 
 **Goal:** Demonstrate ticket triage, SLA priority setting, department routing, and resolution workflows across multiple support tiers.
 
