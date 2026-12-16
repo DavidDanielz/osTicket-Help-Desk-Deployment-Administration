@@ -2,10 +2,10 @@
   <img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
 </p>
 
-<h1 align="center">osTicket: Help Desk Deployment & Administration (Lab)</h1>
+<h1 align="center">Help Desk Deployment & Ticket Lifecycle Simulation</h1>
 
 <p align="center">
-  End-to-end technical deployment of the osTicket help desk system on Microsoft Azure
+  Deployed osTicket on Azure and ran a full support queue: configured roles, departments, teams, and SLA plans (Sev-A/B/C); handled two tickets end-to-end with triage, priority/SLA assignment, escalation, access-control verification, and resolution.
 </p>
 
 ---
